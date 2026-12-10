@@ -1,0 +1,8 @@
+lerobot[smolvla,peft]==0.4.4
+libero
+mujoco>=2.3.0
+wandb
+matplotlib
+pandas
+pyyaml
+pytest
